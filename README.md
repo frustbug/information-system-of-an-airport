@@ -55,5 +55,5 @@ The relational schema uses **8 tables** in third normal form with **7 one-to-man
 1. Install the **.NET 10 SDK**.
 2. Clone the repository:
    ```bash
-   git c[(https://github.com/frustbug/information-system-of-an-airport.git)]
-   cd <information-system-of-an-airport>
+   git clone https://github.com/frustbug/information-system-of-an-airport.git
+   cd information-system-of-an-airport
